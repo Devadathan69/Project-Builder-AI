@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "skills": {
+    "netra-best-practices": {
+      "source": "KeyValueSoftwareSystems/netra-skills",
+      "sourceType": "github",
+      "skillPath": "skills/netra-best-practices/SKILL.md",
+      "computedHash": "cc31493fd6c7f68315aa322ec29af56b215f30b23641bf38a5a2c253fe4845ee"
+    },
+    "netra-evaluation-setup": {
+      "source": "KeyValueSoftwareSystems/netra-skills",
+      "sourceType": "github",
+      "skillPath": "skills/netra-evaluation-setup/SKILL.md",
+      "computedHash": "2eefd91ccab36cd0b3ac14e8c07e5fdb7eb472a6c365aab04e10fb795e5a52c4"
+    },
+    "netra-mcp-usage": {
+      "source": "KeyValueSoftwareSystems/netra-skills",
+      "sourceType": "github",
+      "skillPath": "skills/netra-mcp-usage/SKILL.md",
+      "computedHash": "f8dc4ced51269e7570612256109623715fa38e16ae437ef4b52c7d73a58cfc9d"
+    }
+  }
+}
